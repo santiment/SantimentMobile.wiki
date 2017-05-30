@@ -40,5 +40,5 @@ This is an instruction for those developers who want to use VS Code for developm
     "javascript.validate.enable": false
 }
 ```
-9. Add `.vscode` folder to `.gitignore`.
-9. Restart VS Code. Now it should work correctly.
+10. Add `.vscode` folder to `.gitignore`.
+11. Restart VS Code. Now it should work correctly.

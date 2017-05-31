@@ -9,7 +9,7 @@ This is an instruction for those developers who want to use VS Code for developm
 5. Search for `react native tools` extension (developed by `Visual Studio Mobile Tools`). Then click `Install` button.
 6. Search for `flow language support` extension (developed by `flowtype`). Then click `Install` button.
 7. Install `ESLint` plugin from Dirk Baeumer.
-7. Check that `.babelrc` includes this:
+8. Check that `.babelrc` includes this:
 ```json
 {
     "presets": [
@@ -18,7 +18,7 @@ This is an instruction for those developers who want to use VS Code for developm
     "sourceMaps": true
 }
 ```
-8. Ensure that `jsconfig.json` includes this:
+9. Ensure that `jsconfig.json` includes this:
 ```json
 {
     "compilerOptions": {
@@ -35,7 +35,7 @@ This is an instruction for those developers who want to use VS Code for developm
     ]
 }
 ```
-9. Create `settings.json` file in `.vscode` folder and type this:
+10. Create `settings.json` file in `.vscode` folder and type this:
 ```json
 {
     "javascript.validate.enable": false,
@@ -43,5 +43,5 @@ This is an instruction for those developers who want to use VS Code for developm
     "eslint.run": "onType"
 }
 ```
-10. Add `.vscode` folder to `.gitignore`.
-11. Restart VS Code. Now it should work correctly.
+11. Add `.vscode` folder to `.gitignore`.
+12. Restart VS Code. Now it should work correctly.

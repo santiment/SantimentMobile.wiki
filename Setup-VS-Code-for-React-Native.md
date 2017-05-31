@@ -37,7 +37,9 @@ This is an instruction for those developers who want to use VS Code for developm
 9. Create `settings.json` file in `.vscode` folder and type this:
 ```json
 {
-    "javascript.validate.enable": false
+    "javascript.validate.enable": false,
+    "eslint.enable": true,
+    "eslint.run": "onType"
 }
 ```
 10. Add `.vscode` folder to `.gitignore`.

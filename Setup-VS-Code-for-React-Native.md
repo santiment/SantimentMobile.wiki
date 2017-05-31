@@ -8,6 +8,7 @@ This is an instruction for those developers who want to use VS Code for developm
 4. Input `ext install` command and press `Enter`.
 5. Search for `react native tools` extension (developed by `Visual Studio Mobile Tools`). Then click `Install` button.
 6. Search for `flow language support` extension (developed by `flowtype`). Then click `Install` button.
+7. Install `ESLint` plugin from Dirk Baeumer.
 7. Check that `.babelrc` includes this:
 ```json
 {

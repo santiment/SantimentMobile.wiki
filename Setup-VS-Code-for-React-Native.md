@@ -39,6 +39,7 @@ This is an instruction for those developers who want to use VS Code for developm
 ```json
 {
     "javascript.validate.enable": false,
+    "flow.useNPMPackagedFlow": true,
     "eslint.enable": true,
     "eslint.run": "onType"
 }

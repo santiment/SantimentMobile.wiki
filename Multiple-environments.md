@@ -86,18 +86,16 @@ android {
 }
 ```
 
-To build and install app with specific (not default) flavor, type commands in Terminal:
+To build and run app with specific (not default) flavor, type commands in terminal:
 
 ```
-cd android
-gradle install<flavorName><buildType>
+react-native run-android --variant <flavor and build type>
 ```
 
-Replace `<flavorName>` with name of preferred flavor and `<buildType>` with one of standard types: `Debug` or `Release`. Example:
+Replace `<flavor and build type>` with name of preferred flavor and one of standard build types: `Debug` or `Release`. Example:
 
 ```
-cd android
-gradle installProductionDebug
-gradle installStagingDebug
-gradle installStagingRelease
+react-native run-android --variant productionDebug
+react-native run-android --variant stagingDebug
+react-native run-android --variant stagingRelease
 ```
